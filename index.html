@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Joyeux anniversaire Adèle !</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:#2a1138;font-family:"Trebuchet MS",Verdana,sans-serif;color:#3b1d4f}
+.page{position:fixed;inset:0;display:none;background-size:cover;background-position:center top;padding:0 0 env(safe-area-inset-bottom,0px)}
+.page.on{display:flex;align-items:flex-end;justify-content:center}
+.page::before{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,0) 35%,rgba(40,0,60,.55))}
+.box{position:relative;width:100%;max-width:520px;margin:12px;padding:20px 16px;border-radius:26px;background:rgba(255,255,255,.9);text-align:center;max-height:68vh;overflow-y:auto;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+h1{margin:4px 0;font-size:32px;line-height:1.15;background:linear-gradient(90deg,#ff0080,#ff8c00,#9b30ff,#0099ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{margin:4px 0 10px;font-size:24px;color:#d6007e}
+.name{font-size:38px;font-weight:bold;color:#d6007e}
+.date{display:inline-block;margin:8px 0;padding:8px 18px;border-radius:20px;background:#ff8c00;color:#fff;font-weight:bold;font-size:18px}
+p{font-size:17px;line-height:1.5;margin:8px 0}
+.c{margin:8px 0;padding:12px 14px;border-radius:16px;font-size:16px;line-height:1.45;text-align:left}
+.c1{background:#ffe3ef;color:#b0005a;border-left:6px solid #ff0080}
+.c2{background:#e4f6ff;color:#005f8f;border-left:6px solid #0099ff}
+.c3{background:#fff3d1;color:#9a5a00;border-left:6px solid #ff8c00}
+.c4{background:#e3fbe9;color:#0b6b2c;border-left:6px solid #00c853}
+.c5{background:#efe4ff;color:#5b1a9e;border-left:6px solid #8e2de2}
+.fun{background:#ffe9e0;color:#b3260f;border-left:6px solid #ff512f;font-size:17px}
+button{display:block;width:100%;margin:10px 0 0;padding:14px;border:0;border-radius:16px;font-size:17px;font-weight:bold;color:#fff;cursor:pointer;box-shadow:0 5px 12px rgba(0,0,0,.25)}
+.n{background:linear-gradient(90deg,#8e2de2,#4a00e0)}
+.m{background:linear-gradient(90deg,#11998e,#38ef7d)}
+.f{background:linear-gradient(90deg,#ff512f,#dd2476)}
+.sign{margin-top:12px;font-size:17px;color:#444}
+.sign b{display:block;font-size:28px;color:#e6007a}
+.cake{font-size:46px;display:inline-block;animation:j 1.2s infinite}
+@keyframes j{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+.conf{position:fixed;top:-20px;width:10px;height:14px;z-index:99;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg)}}
+.page::before{background:linear-gradient(to bottom,rgba(0,0,0,.15),rgba(0,0,0,.3))}
+.page.on{align-items:center}
+.box{background:transparent;box-shadow:none;max-height:100%;padding:16px;color:#fff}
+h1{filter:drop-shadow(0 2px 5px rgba(0,0,0,.9))}
+h2,.name,p,.sign{color:#fff;text-shadow:0 2px 6px rgba(0,0,0,.95)}
+.sign b{color:#ffb3dc}
+.c,.fun{background:rgba(0,0,0,.35);color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.9);backdrop-filter:blur(2px)}
+</style>
+</head>
+<body>
+
+<div class="page on" id="p1" style="background-image:url(adele1.jpg);background-position:center 30%">
+ <div class="box">
+  <div class="cake">🎂</div>
+  <h1>Joyeux anniversaire</h1>
+  <div class="name">Adèle 🎉</div>
+  <div class="date">📅 5 décembre</div>
+  <p>Aujourd’hui, c’est ton jour ! Que la vie t’offre <b>beaucoup, beaucoup d’autres 5 décembre</b>. 💖</p>
+  <button class="n" onclick="go(2)">Suivant ➜</button>
+ </div>
+</div>
+
+<div class="page" id="p2" style="background-image:url(adele2.jpg)">
+ <div class="box">
+  <h2>Mes vœux pour toi ✨</h2>
+  <div class="c c1">🩺 Une excellente santé et une énergie qui ne s’éteint jamais.</div>
+  <div class="c c2">💖 Beaucoup de bonheur, chaque jour, même les jours de pluie.</div>
+  <div class="c c3">🎓 De grandes réussites dans tout ce que tu entreprends.</div>
+  <div class="c c4">🤝 Des amis sincères et de l’amour autour de toi.</div>
+  <div class="c c5">🎋 « Le bambou plie sous la tempête mais ne casse jamais, et c’est pour ça qu’il finit toujours plus haut que tout le monde. Sois comme lui, Adèle. »</div>
+  <button class="n" onclick="go(3)">Suivant ➜</button>
+ </div>
+</div>
+
+<div class="page" id="p3" style="background-image:url(adele3.jpg);background-position:center 15%">
+ <div class="box">
+  <h2>Un petit message drôle 😂</h2>
+  <div class="c fun">Adèle, aujourd’hui, tu as officiellement un an de plus, mais rassure-toi, personne n’a jamais vu ton acte de naissance, donc le mystère reste entier ! 😂<br><br>On dit que l’âge apporte la sagesse. Dans ce cas, toi, tu dois être une bibliothèque entière, et moi, je suis encore à la maternelle ! Fais attention en soufflant les bougies : avec autant de flammes, tu risques de déclencher une alerte incendie dans tout le quartier ! 🔥🎂<br><br>Alors mange ton gâteau, danse comme si personne ne regardait, et si on te demande ton âge, réponds : « C’est un secret d’État ! » 🎉</div>
+  <button class="n" onclick="go(4)">Suivant ➜</button>
+ </div>
+</div>
+
+<div class="page" id="p4" style="background-image:url(adele4.jpg);background-position:center 25%">
+ <div class="box">
+  <h1>Joyeux 5 décembre, Adèle !</h1>
+  <p>Que cette année soit la plus belle de ta vie. 🌟</p>
+  <button class="f" onclick="confetti(120)">🎊 Encore des confettis !</button>
+  <div class="sign">Avec toute mon amitié,<b>David Adiha</b></div>
+  <button class="n" onclick="go(1)">↺ Revoir depuis le début</button>
+ </div>
+</div>
+
+<script>
+var cols=["#ff0080","#ff8c00","#ffd800","#00c853","#00b0ff","#9b30ff"];
+function confetti(n){for(var i=0;i<n;i++){var c=document.createElement("div");c.className="conf";c.style.left=Math.random()*100+"vw";c.style.background=cols[Math.floor(Math.random()*cols.length)];c.style.animationDuration=(2+Math.random()*3)+"s";c.style.animationDelay=(Math.random()*.8)+"s";document.body.appendChild(c);setTimeout(function(e){e.remove()},6500,c);}}
+function go(n){for(var i=1;i<=4;i++)document.getElementById("p"+i).classList.toggle("on",i===n);confetti(60);}
+window.addEventListener("load",function(){confetti(80)});
+</script>
+</body>
+</html>
